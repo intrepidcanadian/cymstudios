@@ -177,7 +177,6 @@ export default function Home() {
               </a>
               <div className={styles.contactSub}>
                 <span>tony.lau@cymadvisory.com</span>
-                <span>Response &lt; 24h</span>
               </div>
             </div>
           </div>
